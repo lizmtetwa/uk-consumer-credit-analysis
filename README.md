@@ -8,6 +8,8 @@ A descriptive analysis of UK consumer credit balances, CPI annual inflation and 
 
 [Open UK Consumer Credit Dashboard](https://uk-consumer-credit-analysis-tbycnnktkyagasdgfketxo.streamlit.app/)
 
+![Full dashboard with headline indicators and visualisations for consumer credit balances, annual growth, credit composition, CPI inflation, and Bank Rate](assets/consumer-credit-dashboard.png)
+
 ### Business Questions
 
 - How did total consumer credit change from 2019 to 2025?
@@ -43,6 +45,12 @@ The original source files are retained in `data/raw/`. The cleaning pipeline:
 Total consumer credit is compared with credit card plus other consumer credit using a £1 million tolerance. Across the 84 months, 65 reconcile exactly and 19 differ by exactly £1 million. Reported values are preserved; they are not adjusted to force a match.
 
 ## Key Findings and Limitations
+
+### Key Findings at a Glance
+
+- Total consumer credit reached **£247.824 billion** in December 2025, **10.5%** above December 2019.
+- Total consumer credit fell **9.9%** in 2020, with credit card balances falling **19.4%**.
+- From December 2022 to December 2025, credit card balances increased **23.9%**, compared with **18.0%** for other consumer credit.
 
 Total consumer credit fell **9.9%** from December 2019 to December 2020, then declined again in 2021 before rising in each year from 2022 through 2025. By December 2025, it reached **£247.824 billion**, **10.5%** above December 2019.
 

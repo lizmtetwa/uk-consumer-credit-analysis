@@ -2,11 +2,16 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 
 import altair as alt
 import pandas as pd
 import streamlit as st
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.data_cleaning import PROJECT_MONTHS
 from src.trend_analysis import (
@@ -17,7 +22,6 @@ from src.trend_analysis import (
 )
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
 TOTAL_CREDIT_COLOR = "#17365D"
 CARD_CREDIT_COLOR = "#16865D"

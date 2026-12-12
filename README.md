@@ -4,6 +4,10 @@
 
 A descriptive analysis of UK consumer credit balances, CPI annual inflation and the Bank of England Bank Rate from January 2019 to December 2025. It compares aggregate credit trends with inflation and policy-rate movements; it does not estimate causal effects or individual household financial pressure.
 
+### Live Interactive Dashboard
+
+[Open UK Consumer Credit Dashboard](https://uk-consumer-credit-analysis-tbycnnktkyagasdgfketxo.streamlit.app/)
+
 ### Business Questions
 
 - How did total consumer credit change from 2019 to 2025?
